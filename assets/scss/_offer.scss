@@ -1,0 +1,30 @@
+.offer {
+    height: 100vh;
+    background: var(--gradient-main);
+    min-height: 600px;
+
+    * {
+        font-weight: 800;
+    }
+
+    &__headline {
+        color: var(--color-second);
+    }
+
+    &__content {
+        color: var(--color-white);
+        gap: var(--size-md);
+        justify-content: center;
+        height: 100%;
+        // position: absolute;
+
+        &.active {
+            opacity: 0;
+            visibility: hidden;
+        }
+    }
+
+    &__text {
+        font-size: var(--size-xs);
+    }
+}

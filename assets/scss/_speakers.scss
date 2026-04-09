@@ -1,0 +1,40 @@
+.speakers {
+    background: url(./images/background.png) center/cover no-repeat;
+
+    &__slider {
+        overflow: visible;
+    }
+
+    &__slide {
+        display: flex;
+        flex-direction: column;
+        gap: var(--size-xxs);
+    }
+
+    * {
+        color: var(--color-white);
+    }
+
+    &__content {
+        gap: var(--size-xxxs);
+        position: relative;
+    }
+
+    &__arrow {
+        position: absolute;
+        max-width: 10vw;
+        width: 100%;
+        min-width: 50px;
+        right: 0;
+        top: 0;
+        transform: rotate(-90deg) translateY(-30%) translateX(20%);
+
+        @media (min-width: 1024px) {
+            display: none;
+        }
+    }
+    &__text {
+        font-size: var(--size-xs);
+        font-weight: 600;
+    }
+}
